@@ -1,0 +1,943 @@
+text,intent
+hi,greeting
+hello,greeting
+hey,greeting
+hey there,greeting
+good morning,greeting
+good afternoon,greeting
+good evening,greeting
+yo,greeting
+hiya,greeting
+sup,greeting
+greetings,greeting
+morning,greeting
+howdy,greeting
+hello hello,greeting
+hey hey,greeting
+hi there,greeting
+hey whats up,greeting
+hello can you help me,greeting
+hi i need some help,greeting
+hey good morning,greeting
+hey there how are you,greeting
+hello anyone there,greeting
+hi just have a quick question,greeting
+hi there hope you can help,greeting
+hey im looking for something,greeting
+hi hows it going,greeting
+hello i need assistance please,greeting
+hey can you help me out real quick,greeting
+hiya there,greeting
+hey sup,greeting
+hello good sir,greeting
+hi good day,greeting
+morning morning,greeting
+hey you there,greeting
+hello can someone help,greeting
+hi hi,greeting
+hey just wanted to ask something,greeting
+hola,greeting
+hi there quick question,greeting
+hello im here,greeting
+hey i need help with an order,greeting
+good day to you,greeting
+hi hope youre well,greeting
+hey can i ask something,greeting
+hello there friend,greeting
+hi im a customer,greeting
+hey just browsing,greeting
+hello i have a question,greeting
+hi can you assist,greeting
+hey need a hand,greeting
+morning can you help,greeting
+hi there anyone home,greeting
+hello hello hello,greeting
+hey quick one,greeting
+hi just checking in,greeting
+hello im new here,greeting
+hi whats good,greeting
+hey can we chat,greeting
+hello im looking for help,greeting
+hi there just a quick one,greeting
+hey how do you do,greeting
+hi can i get some help,greeting
+hello i need to ask something,greeting
+hey there quick q,greeting
+hi im trying to reach support,greeting
+hello hello can you hear me,greeting
+hey good to see you,greeting
+hi is anyone available,greeting
+hello need assistance,greeting
+hey i got a question,greeting
+hi just wanted to say hi,greeting
+hello quick question for you,greeting
+hey can you help me real quick,greeting
+hi there im a bit lost,greeting
+hello anyone around,greeting
+hey just need a little help,greeting
+hi can someone assist me,greeting
+hello hope you can help me,greeting
+hey there need a favor,greeting
+hi im here to ask something,greeting
+hello support,greeting
+hey just wanted to check something,greeting
+hi can i talk to someone,greeting
+hello hello there,greeting
+hey how are ya,greeting
+hi im reaching out,greeting
+hello can you help a customer,greeting
+hey just a quick question,greeting
+hi need some info,greeting
+hello just checking,greeting
+hey there can you help,greeting
+hi im a new customer,greeting
+hello i have an issue,greeting
+hey can i get assistance,greeting
+hi there just need help,greeting
+hello how can i get help,greeting
+hey quick help please,greeting
+hi just a sec of your time,greeting
+hello im trying to buy something,greeting
+hey im here for support,greeting
+hi can you point me in the right direction,greeting
+hello looking for some help,greeting
+hey just wanted to reach out,greeting
+hi im lost can you help,greeting
+hello need a quick answer,greeting
+hey there support,greeting
+hi can i ask a question,greeting
+hello im trying to order,greeting
+hey just checking in,greeting
+hi there how may i help you help me,greeting
+hello good people,greeting
+hey can someone answer,greeting
+hi quick q,greeting
+hello im a customer here,greeting
+hey just a moment of your time,greeting
+hi need a hand please,greeting
+hello can you assist me,greeting
+hey there friend,greeting
+hi how do i get started,greeting
+hello just a question,greeting
+hey hope all is well,greeting
+hi there can you help me out,greeting
+hello i need guidance,greeting
+hey quick question here,greeting
+hi just wanted to ask,greeting
+hello anyone can help,greeting
+hey im looking for support,greeting
+hi can you help me with something,greeting
+hello i have a small problem,greeting
+hey can you spare a minute,greeting
+hi there im here,greeting
+hello quick help,greeting
+hey support team,greeting
+hi good morning to you,greeting
+hello just checking in,greeting
+hey can you help me today,greeting
+hi i need a quick answer,greeting
+hello there how are you doing,greeting
+hey just need a minute,greeting
+hi im reaching out for help,greeting
+hello can i get some help,greeting
+hey there quick question,greeting
+hi just wanted to reach out,greeting
+hello need some assistance,greeting
+hey hows everything,greeting
+hi can you help me please,greeting
+hello im a bit confused,greeting
+hey just a quick one,greeting
+hi there support team,greeting
+hello can you help me out,greeting
+hey im here to get help,greeting
+hi quick question for support,greeting
+hello just need a hand,greeting
+hey can i get some help,greeting
+hi there im trying to reach someone,greeting
+hello good afternoon to you,greeting
+hey just checking something,greeting
+hi need help please,greeting
+hello can you assist a customer,greeting
+hey there hows it going,greeting
+hi just a quick help,greeting
+hello im here for assistance,greeting
+hey can you help me with this,greeting
+hi there quick help please,greeting
+hello need a quick hand,greeting
+hey just wanted to ask something,greeting
+hi can someone help me,greeting
+hello im a customer looking for help,greeting
+hey quick question please,greeting
+hi there just checking,greeting
+hello can i ask you something,greeting
+hey how are things,greeting
+hi need some guidance,greeting
+hello just wanted to reach out,greeting
+hey can you help a customer out,greeting
+hi im here with a question,greeting
+hello there need help,greeting
+hey just a question,greeting
+hi can you help me quickly,greeting
+hello im trying to get support,greeting
+hey there can i ask something,greeting
+hi just need assistance,greeting
+hello quick question here,greeting
+hey can you assist,greeting
+hi there just a question,greeting
+hello im reaching out for support,greeting
+hey need a quick answer,greeting
+hi can you help me out please,greeting
+hello just need some help,greeting
+hey there quick help,greeting
+hi im looking for assistance,greeting
+hello can you help me with a question,greeting
+hey just reaching out,greeting
+hi need a bit of help,greeting
+hello im here to ask something,greeting
+hey quick question for you,greeting
+hi there can you assist me,greeting
+hello just wanted to check in,greeting
+hey can you help me real fast,greeting
+hi im here for support,greeting
+hello need some quick help,greeting
+hey just a small question,greeting
+hi can you help me out here,greeting
+hello im looking to get help,greeting
+hey there just checking in,greeting
+hi quick help please,greeting
+hello can someone assist me please,greeting
+where is my order,track_order
+whr is my stuff,track_order
+can you track my package for me,track_order
+"i ordered a shirt two weeks ago and still nothing, can you check",track_order
+wheres my spark plug order,track_order
+track my order pls,track_order
+my engine part hasn't arrived yet where is it,track_order
+can u tell me where my package is,track_order
+i need to know the status of my order,track_order
+order still not here whats going on,track_order
+hey i ordered brake pads last week any update,track_order
+where is it,track_order
+my dress was supposed to come yesterday where is it,track_order
+can you check the shipping status of my order #45231,track_order
+i ordered a size medium shirt 10 days ago and i still havent got it,track_order
+tracking number not working can you help,track_order
+wheres my delivery,track_order
+has my order shipped yet,track_order
+i need my spark plugs by friday is it coming,track_order
+my package says delivered but i never got it,track_order
+can you tell me when my order will arrive,track_order
+ordered an engine part 3 weeks ago still waiting this is ridiculous,track_order
+wheres my shirt,track_order
+how long until my order gets here,track_order
+my order is late can you check where it is please,track_order
+wheres my package,track_order
+any update on my order,track_order
+order status please,track_order
+track my package,track_order
+wheres my engine part,track_order
+i ordered a jacket where is it,track_order
+has my shirt shipped,track_order
+my order hasnt arrived,track_order
+can you track order 77421,track_order
+still waiting on my spark plug,track_order
+my brake pads are late where are they,track_order
+tracking says in transit for 5 days whats happening,track_order
+wheres my stuff,track_order
+i ordered a dress where is it,track_order
+whens my order arriving,track_order
+my package is stuck somewhere can you check,track_order
+order #55621 status,track_order
+i havent received my order yet,track_order
+can you find my package,track_order
+where did my order go,track_order
+my shirt is taking forever where is it,track_order
+wheres my brake pads,track_order
+i ordered spark plugs last monday any news,track_order
+can you check my delivery status,track_order
+my order still says processing why,track_order
+wheres my engine part its been a week,track_order
+i need an update on my order,track_order
+my package hasnt moved in days,track_order
+can you tell me where my order is,track_order
+wheres my size large shirt,track_order
+order not delivered yet,track_order
+i want to track my shipment,track_order
+my delivery is late,track_order
+wheres my jacket order,track_order
+any word on my spark plugs,track_order
+my order is missing,track_order
+can you locate my package,track_order
+where is my size 10 dress,track_order
+my engine part is delayed why,track_order
+whens my package coming,track_order
+track order please,track_order
+my order number is 88912 can you check,track_order
+wheres my stuff its been 2 weeks,track_order
+can you check if my order shipped,track_order
+my shirt order hasnt arrived,track_order
+still no sign of my brake pads,track_order
+i need to know where my order is,track_order
+wheres my spark plug,track_order
+my delivery hasnt come,track_order
+can you track my shirt order,track_order
+order 33412 where is it,track_order
+my engine part still not here,track_order
+wheres my dress order,track_order
+my package is late again,track_order
+can you check my tracking,track_order
+i ordered a shirt where is it now,track_order
+my order is stuck in transit,track_order
+whens my spark plug arriving,track_order
+can you tell me the status of order 66123,track_order
+my brake pads havent shipped yet why,track_order
+wheres my order from last week,track_order
+my jacket hasnt arrived,track_order
+track my delivery please,track_order
+order not here yet,track_order
+wheres my package its been 10 days,track_order
+can you find out where my order is,track_order
+my shirt still hasnt come,track_order
+wheres my engine part order,track_order
+i need my order tracked,track_order
+my package is missing,track_order
+can you check order 99823,track_order
+wheres my stuff its late,track_order
+my dress is delayed,track_order
+tracking not updating can you check,track_order
+my order hasnt shipped yet,track_order
+wheres my spark plugs,track_order
+any update on order 77612,track_order
+my package is taking too long,track_order
+can you check where my shirt is,track_order
+my engine part is somewhere i dont know where,track_order
+wheres my jacket,track_order
+my brake pads order is late,track_order
+can you track my spark plug order,track_order
+my order should have arrived by now,track_order
+wheres my delivery its been a week,track_order
+can you check my order status please,track_order
+my shirt is missing,track_order
+i need to find my package,track_order
+wheres my size small shirt,track_order
+my engine part hasnt come,track_order
+track my shirt please,track_order
+my order is nowhere to be seen,track_order
+can you tell me where my spark plugs are,track_order
+wheres my brake pad order,track_order
+my dress hasnt shipped yet,track_order
+can you check the status of my order,track_order
+wheres my package its been ages,track_order
+my jacket order is late,track_order
+i want to know where my order is,track_order
+wheres my engine part now,track_order
+track order 11223 please,track_order
+my shirt is late,track_order
+wheres my spark plug delivery,track_order
+can you find my shirt order,track_order
+my package is lost,track_order
+wheres my brake pads order,track_order
+my order still hasnt arrived,track_order
+can you check shipping for order 44521,track_order
+wheres my dress,track_order
+my engine part is delayed can you check,track_order
+tracking number isnt working,track_order
+wheres my jacket order 33456,track_order
+my order has been stuck for days,track_order
+can you locate order 22311,track_order
+wheres my spark plug order i need it,track_order
+my shirt hasnt shipped,track_order
+can you check my package status,track_order
+wheres my stuff from last tuesday,track_order
+my brake pads havent arrived,track_order
+track my engine part please,track_order
+wheres my dress order its late,track_order
+my package hasnt updated in 3 days,track_order
+can you tell me where order 55123 is,track_order
+my shirt is taking too long,track_order
+wheres my spark plug its urgent,track_order
+my order is delayed again,track_order
+can you track my brake pads,track_order
+wheres my jacket its been 2 weeks,track_order
+my engine part order status please,track_order
+my package is somewhere else apparently,track_order
+can you find order 88712,track_order
+wheres my shirt order,track_order
+my delivery is very late,track_order
+tracking says delivered but i dont have it,track_order
+wheres my spark plugs order,track_order
+my order is stuck at customs can you check,track_order
+can you locate my dress,track_order
+wheres my brake pads its been 8 days,track_order
+my jacket hasnt shipped,track_order
+can you check order 66991 status,track_order
+wheres my engine part order from last week,track_order
+my package is delayed again,track_order
+track my spark plug shipment,track_order
+wheres my shirt its been forever,track_order
+my order is not moving,track_order
+can you find my package please,track_order
+wheres my dress its late,track_order
+my spark plug order hasnt arrived,track_order
+track order 77812,track_order
+wheres my brake pads delivery,track_order
+my shirt order is missing,track_order
+can you check the tracking for my engine part,track_order
+wheres my jacket its delayed,track_order
+my order still shows pending why,track_order
+can you track my dress order,track_order
+wheres my spark plug order 99123,track_order
+my brake pads are stuck somewhere,track_order
+can you check my shirt delivery,track_order
+wheres my engine part its been weeks,track_order
+my order is somewhere i dont know,track_order
+track my jacket order please,track_order
+wheres my dress order 55221,track_order
+my shirt is still not here,track_order
+can you locate my spark plug order,track_order
+wheres my brake pads its late,track_order
+my order is very delayed,track_order
+can you check where my engine part is,track_order
+i want a refund,refund
+i want a refund asap,refund
+can i get my money back,refund
+this shirt doesnt fit i need a refund,refund
+the spark plug is broken i want a refund now,refund
+refund pls,refund
+i ordered the wrong size can i get a refund,refund
+this is ridiculous i want my money back,refund
+the engine part doesnt work i need a refund,refund
+can you process a refund for my order,refund
+i received a damaged dress i want a refund,refund
+give me my money back this is unacceptable,refund
+how do i get a refund,refund
+the brake pads are the wrong ones refund please,refund
+i want to return this and get a refund,refund
+this shirt is defective refund asap,refund
+i need a refund for order #88123,refund
+you sent me the wrong part i want a refund,refund
+refund my order please this is the second time,refund
+can i return the spark plug and get my money back,refund
+i demand a refund this is terrible service,refund
+the size is way off i want my money back,refund
+please refund my order i dont want it anymore,refund
+i was charged twice i need a refund,refund
+this engine part is faulty refund now,refund
+refund,refund
+give me a refund,refund
+i want my money back,refund
+money back please,refund
+refund asap,refund
+the shirt came ripped i want a refund,refund
+my spark plug doesnt fit refund,refund
+wrong size sent refund please,refund
+engine part broke after one day refund,refund
+the dress is not what i ordered refund,refund
+brake pads are wrong refund now,refund
+i need my money back this is a scam,refund
+refund my order now,refund
+the jacket is damaged i want a refund,refund
+spark plug arrived cracked refund,refund
+i want to return this shirt,refund
+can i get a refund on my engine part,refund
+refund please this is ridiculous,refund
+the size chart was wrong refund,refund
+the shirt is too small refund,refund
+the dress color is wrong refund,refund
+engine part faulty money back,refund
+spark plug dont work refund please,refund
+brake pads squeak refund now,refund
+i want a full refund,refund
+refund my shirt order,refund
+the jacket doesnt fit refund,refund
+engine part arrived broken refund,refund
+i want a refund on my spark plug,refund
+the dress is faulty refund,refund
+refund order 44821,refund
+wrong item sent refund please,refund
+i need a refund this is unacceptable,refund
+the shirt fabric is terrible refund,refund
+spark plug is defective refund,refund
+refund my engine part order,refund
+brake pads wrong size refund,refund
+dress doesnt fit refund,refund
+jacket zipper broke refund,refund
+i want to return the engine part,refund
+refund please asap,refund
+the spark plug broke immediately refund,refund
+shirt arrived stained refund,refund
+wrong size shipped refund now,refund
+refund my brake pads order,refund
+engine part doesnt match description refund,refund
+dress has a hole refund,refund
+spark plug damaged refund,refund
+jacket is torn refund,refund
+i want my money back now,refund
+refund my order 77213,refund
+shirt color is different refund,refund
+engine part is the wrong model refund,refund
+brake pads are used refund,refund
+spark plug wont work refund,refund
+dress is damaged refund,refund
+refund please this is the second time,refund
+jacket is wrong size refund,refund
+i need a refund on order 33921,refund
+shirt is defective refund,refund
+engine part arrived late and broken refund,refund
+spark plug is not what i ordered refund,refund
+refund my dress,refund
+brake pads are faulty refund,refund
+i want a refund for my last order,refund
+shirt has a tear refund,refund
+engine part wrong refund now,refund
+spark plug is wrong type refund,refund
+dress is too big refund,refund
+jacket is too small refund,refund
+i need my money back asap,refund
+refund order 55123 please,refund
+shirt is wrong size refund,refund
+engine part is broken refund,refund
+spark plug is damaged refund,refund
+dress is defective refund now,refund
+brake pads dont fit refund,refund
+i want to return my shirt,refund
+refund the engine part,refund
+spark plug faulty refund,refund
+jacket color is wrong refund,refund
+dress size is wrong refund,refund
+refund my spark plug order please,refund
+shirt arrived damaged refund,refund
+engine part is not working refund,refund
+brake pads are defective refund,refund
+i need a refund on the dress,refund
+spark plug is broken refund now,refund
+jacket is defective refund,refund
+refund order 11823,refund
+shirt is too big refund,refund
+engine part wrong model refund,refund
+spark plug wrong size refund,refund
+dress is not as described refund,refund
+brake pads are broken refund,refund
+refund my jacket order,refund
+shirt has stains refund,refund
+engine part is faulty refund,refund
+spark plug has issues refund,refund
+dress is wrong color refund,refund
+jacket is damaged refund now,refund
+i want a refund on order 22441,refund
+shirt is too tight refund,refund
+engine part doesnt fit refund,refund
+spark plug is not compatible refund,refund
+dress is ripped refund,refund
+brake pads are wrong refund,refund
+refund please this is bad,refund
+shirt is faulty refund now,refund
+engine part broke refund,refund
+spark plug is defective refund,refund
+dress is damaged refund asap,refund
+jacket is wrong refund,refund
+refund my order this is awful,refund
+shirt fabric is bad refund,refund
+engine part arrived late refund,refund
+spark plug is wrong refund,refund
+dress is not right refund,refund
+brake pads are faulty refund now,refund
+refund order 99812,refund
+shirt is defective refund please,refund
+engine part is wrong refund,refund
+spark plug is bad refund,refund
+dress is too small refund,refund
+jacket is wrong size refund,refund
+refund my dress order,refund
+shirt is wrong refund now,refund
+engine part is damaged refund,refund
+spark plug faulty refund please,refund
+dress is wrong size refund,refund
+brake pads broken refund,refund
+i want my money back this is ridiculous,refund
+shirt is bad refund,refund
+engine part broken refund,refund
+spark plug is wrong model refund,refund
+dress is defective refund please,refund
+jacket is bad refund,refund
+refund my order asap,refund
+shirt is damaged refund please,refund
+engine part is faulty refund now,refund
+spark plug is faulty refund,refund
+dress is wrong refund,refund
+brake pads are wrong refund now,refund
+refund order 77341,refund
+shirt is wrong size refund please,refund
+engine part wrong type refund,refund
+spark plug defective refund,refund
+dress is damaged refund now,refund
+jacket is wrong model refund,refund
+refund please,refund
+i want a refund now,refund
+money back asap,refund
+shirt is broken refund,refund
+engine part is bad refund,refund
+i need to change my shipping address,change_address
+can i change the address on my order,change_address
+i put the wrong address can you fix it,change_address
+change my delivery address pls,change_address
+i moved i need my order sent to a new address,change_address
+can you update my address for order #5567,change_address
+wrong address on my shirt order can you change it,change_address
+i need to change where my engine part is delivered,change_address
+please change my address before it ships,change_address
+i typed my address wrong can you correct it,change_address
+can i update the shipping address for my spark plug order,change_address
+need to change address asap order already placed,change_address
+i want my order sent to my work address instead,change_address
+how do i change my delivery address,change_address
+can you switch the address on my order to a different one,change_address
+i entered the wrong zip code can you fix the address,change_address
+please send my order to a new address i just moved,change_address
+change address on order 99812 please,change_address
+i need the brake pads sent to my new house,change_address
+can you redirect my package to another address,change_address
+i gave you the wrong address for my dress order,change_address
+update my address please the old one is wrong,change_address
+can i change the address after ordering,change_address
+my shipping address is incorrect can you fix it before it ships,change_address
+need to change delivery address for my shirt order thanks,change_address
+change my address,change_address
+wrong address please fix,change_address
+update my shipping address,change_address
+can you change my address,change_address
+i need my order sent elsewhere,change_address
+address is wrong can you fix,change_address
+i want to change my delivery address,change_address
+can you update where my order goes,change_address
+change address for order 11234,change_address
+i moved please redirect my package,change_address
+wrong address on my engine part order,change_address
+can i update my address before it ships,change_address
+i need to change my shipping info,change_address
+please change the address on my order,change_address
+i entered the wrong address help,change_address
+change my address on order 55231,change_address
+need to redirect my spark plug order,change_address
+i put wrong address on my dress order,change_address
+can you fix my shipping address,change_address
+i want my jacket sent to a different address,change_address
+change delivery address please,change_address
+my address is wrong can you change it,change_address
+i need to update my shipping address,change_address
+can you send my order to my new place,change_address
+wrong address fix please,change_address
+change my address for order 88123,change_address
+i need my order sent to a different address,change_address
+please update my address,change_address
+i gave wrong address for my shirt,change_address
+can you redirect my delivery,change_address
+change address on my engine part order,change_address
+i moved last week need new address,change_address
+can you fix my address on file,change_address
+update shipping address for order 33412,change_address
+wrong address please change,change_address
+i need to change where my spark plug goes,change_address
+can you change delivery address,change_address
+my order address is wrong,change_address
+change my address pls,change_address
+i want my order at my new house,change_address
+need address updated on order 77213,change_address
+address change please,change_address
+i typed my address wrong,change_address
+can you change the shipping address,change_address
+wrong zip code on my order,change_address
+please redirect my package,change_address
+i moved can you update my address,change_address
+change my shipping address for order 99812,change_address
+i need my dress sent to another address,change_address
+can you update my delivery info,change_address
+wrong address on my brake pads order,change_address
+i need to change my address asap,change_address
+change address order 44521,change_address
+my address changed can you update it,change_address
+please send to my new address,change_address
+i want my spark plug sent to my office,change_address
+can you fix the address on my order,change_address
+wrong address entered please fix,change_address
+i need my order redirected,change_address
+change delivery address for order 66991,change_address
+i put wrong address on my jacket order,change_address
+can you change where my order is going,change_address
+update address on my order please,change_address
+i need my order sent to a new place,change_address
+wrong address on order 55123,change_address
+please change delivery address,change_address
+change address for my spark plug order,change_address
+i moved need to update address,change_address
+can you change my shipping info,change_address
+wrong address can you redirect,change_address
+i need my engine part sent elsewhere,change_address
+change my order address,change_address
+i entered wrong address on my dress order,change_address
+can you update address for order 11823,change_address
+wrong address please correct,change_address
+i want my order at a different address,change_address
+change shipping address for order 77812,change_address
+need to redirect my shirt order,change_address
+i put the wrong street on my order,change_address
+can you change my delivery address,change_address
+wrong address on my spark plug order,change_address
+i need my order sent to another location,change_address
+change address please,change_address
+update my shipping info please,change_address
+i moved please update address,change_address
+can you redirect my order to my work,change_address
+wrong address entered can you fix,change_address
+i need to change the address on my order 22441,change_address
+change my address before it ships,change_address
+i want my dress sent to a new address,change_address
+can you fix my shipping address please,change_address
+wrong address on my engine part order,change_address
+please update address for order 88712,change_address
+i moved can you redirect my package,change_address
+change delivery address for order 55221,change_address
+i need my order sent to my parents house,change_address
+wrong address on my brake pads,change_address
+can you change my address on order 99123,change_address
+i typed the wrong address help,change_address
+please change my shipping address,change_address
+i need my order redirected asap,change_address
+change address on my dress order,change_address
+wrong address fix asap,change_address
+i want my order sent to a new place,change_address
+can you update my address please,change_address
+wrong address on my jacket order,change_address
+i moved need new delivery address,change_address
+change my shipping info for order 33921,change_address
+please redirect my shirt order,change_address
+i need to update my address on file,change_address
+wrong address on my spark plug,change_address
+can you change where my package goes,change_address
+i want my order sent to my office,change_address
+change address order 77341,change_address
+i put the wrong address on my order,change_address
+please fix my address on order 66123,change_address
+i need my engine part redirected,change_address
+wrong address for my dress order,change_address
+can you update my shipping address please,change_address
+i moved please send to new address,change_address
+change my delivery info,change_address
+i need to change my address for order 88123,change_address
+wrong address on my shirt,change_address
+can you redirect my order please,change_address
+i want my package sent to a new address,change_address
+change address for my brake pads,change_address
+i typed wrong address on my order,change_address
+please update my delivery address,change_address
+wrong address on my engine part,change_address
+i need my order at a different place,change_address
+can you change address on order 44521,change_address
+i moved can you fix my address,change_address
+wrong shipping address please fix,change_address
+change my address asap,change_address
+i want my order sent elsewhere,change_address
+can you update address on order 77213,change_address
+wrong address on my spark plug order,change_address
+i need to change where my dress goes,change_address
+please change my address on order 11823,change_address
+i put wrong address on my engine part,change_address
+can you redirect my spark plug,change_address
+change delivery address please asap,change_address
+i need my order sent to a new location,change_address
+wrong address on my jacket,change_address
+can you fix my shipping address on order 99812,change_address
+i want my shirt sent to a new address,change_address
+please update my address on file,change_address
+change address for my dress order,change_address
+i moved please redirect my order,change_address
+wrong address on my brake pads order,change_address
+can you change my delivery info,change_address
+i need my order redirected to my new house,change_address
+wrong address on my spark plug,change_address
+please change my delivery address,change_address
+change address on my engine part order,change_address
+i want to talk to a human,human
+can i speak to a real person,human
+connect me to an agent please,human
+i need a human not a bot,human
+let me talk to someone real,human
+agent please,human
+can you transfer me to a person,human
+i want to speak with a customer service rep,human
+human pls,human
+get me a real person this bot is useless,human
+can i talk to an actual human being,human
+i need to speak to a manager,human
+transfer me to a live agent,human
+stop the bot i want a human,human
+is there a real person i can talk to,human
+please connect me with a human agent,human
+i dont want a bot give me a person,human
+can you put me through to someone,human
+i need real help talk to a human,human
+speak to human now,human
+connect me to customer service please,human
+i want a live person not this automated stuff,human
+can i chat with a real agent,human
+let me speak to a representative,human
+human agent asap this is urgent,human
+human,human
+real person please,human
+agent,human
+talk to human,human
+i want a person,human
+real human please,human
+connect me to a human,human
+can i talk to someone,human
+i need a real agent,human
+live agent please,human
+human support please,human
+i want to talk to someone real,human
+get me a human,human
+transfer to human,human
+human now,human
+let me talk to a person,human
+i need to talk to an agent,human
+can you connect me to a real person,human
+i want an actual human,human
+speak to an agent,human
+human help please,human
+real person now,human
+i need human support,human
+connect me to someone,human
+i want to speak to a human,human
+can you get me a real person,human
+human please,human
+talk to a real person,human
+i need someone real,human
+agent now please,human
+let me talk to an agent,human
+connect to human,human
+human agent please,human
+i want a real human,human
+can i speak to an agent,human
+real person support,human
+get me someone real,human
+transfer me to human,human
+i need a live person,human
+human assistance please,human
+talk to human please,human
+i want to talk to an agent,human
+can you connect me to a human,human
+human rep please,human
+real agent please,human
+i want a human agent,human
+get me a human please,human
+connect me to a real agent,human
+i need to talk to a person,human
+can you get me a human,human
+human now please,human
+i want to speak to an agent,human
+let me speak to a human,human
+transfer me to a person,human
+real human now,human
+i need a real human,human
+human help now,human
+talk to a human please,human
+connect me to an agent,human
+i want a person now,human
+get me an agent,human
+human support now,human
+i need to speak to someone,human
+can i get a human,human
+let me talk to a real agent,human
+speak to human please,human
+i want a live agent,human
+human please now,human
+connect to a person,human
+i need to talk to someone real,human
+get me a live agent,human
+real person please now,human
+i want to speak to someone,human
+human agent now,human
+transfer to a human,human
+talk to someone please,human
+can you connect me to someone,human
+i need an agent,human
+human support asap,human
+let me talk to a human,human
+get me a real agent,human
+i want to talk to someone real,human
+connect me to human please,human
+i need to speak to a human,human
+real agent now,human
+human please asap,human
+talk to a real person please,human
+i want an agent,human
+get me a person,human
+human now asap,human
+let me talk to someone,human
+connect me to a live agent,human
+i need to talk to an actual person,human
+can i talk to a rep,human
+human rep now,human
+i want to speak to a person,human
+real human support,human
+get me a rep,human
+talk to a human now,human
+i need a person please,human
+human agent asap,human
+connect to a real person,human
+i want to talk to a rep,human
+get me a human agent,human
+let me speak to a real person,human
+human support please now,human
+i need a rep,human
+talk to a person please,human
+connect me to a rep,human
+i want a rep,human
+real person please asap,human
+get me someone please,human
+human help asap,human
+i need to talk to a manager,human
+can i speak to someone in charge,human
+get me a supervisor,human
+i want to talk to your manager,human
+can you transfer me to a supervisor,human
+i need a human agent please,human
+let me speak to a manager,human
+connect me to a supervisor,human
+i want to talk to a real person now,human
+human please help me,human
+can i get a real person,human
+i need human help,human
+get me a real human now,human
+talk to a supervisor please,human
+i want a supervisor,human
+connect me to a manager,human
+i need a human now,human
+real person support please,human
+human agent now please,human
+talk to a human agent,human
+i want to speak to a supervisor,human
+get me a human now,human
+connect me to a manager please,human
+i need a supervisor,human
+human help please now,human
+let me speak to a supervisor,human
+i want a real person please,human
+talk to a manager please,human
+i need a live human,human
+connect me to a real human,human
+human now help,human
+i want a human now,human
+get me a supervisor,human
+real human please now,human
+talk to a real human,human
+i need to speak to a supervisor,human
+human please now asap,human
+i want a live human,human
+connect me to a supervisor please,human
+get me a real human please,human
+i want a refund and change my address,refund
+i want a refund and change my address,change_address
+i need a refund and a new address,refund
+i need a refund and a new address,change_address
+refund and change address,refund
+refund and change address,change_address

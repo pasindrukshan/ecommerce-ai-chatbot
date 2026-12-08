@@ -1,0 +1,5 @@
+api.env
+.env
+__pycache__/
+*.pkl
+.ipynb_checkpoints/
