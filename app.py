@@ -8,9 +8,14 @@ from datetime import datetime
 from dotenv import load_dotenv
 from groq import Groq
 
-# Load API key
-load_dotenv("api.env")
-client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+# --- SECURE KEY LOADING ---
+try:
+    GROQ_API_KEY = st.secrets["GROQ_API_KEY"]
+except Exception:
+    load_dotenv("api.env")
+    GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+
+client = Groq(api_key=GROQ_API_KEY)
 
 # --- PAGE CONFIGURATION ---
 st.set_page_config(page_title="Customer Support AI Agent", page_icon="🛒", layout="centered")
